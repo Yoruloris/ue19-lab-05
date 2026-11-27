@@ -1,4 +1,5 @@
 # ue19-lab-05
+HEAD
 
 Application Python qui interroge un service d'API public pour afficher une phrase de Chuck Norris.
 
@@ -33,3 +34,6 @@ Dockerfile : fichier qui permet de créer l'image du conteneur, qui doit exécut
 requirements.txt : Les prérequis à installer pour faire démarrer app.py
 
 README.md : description des fonctionnalités du programme
+
+Labo Séc op 5
+ 1397fd784f1e61650dafab6cccceb6acfb39919e
